@@ -158,7 +158,7 @@ I’d like to acknowledge the following:
 If you have any suggestions, questions, or just want to connect:
 
 - **Email**: [federico.bessi@gmail.com](mailto:federico.bessi@gmail.com)  
-- **LinkedIn**: [Federico Bessi](https://www.linkedin.com/in/federicobessi)
+- **LinkedIn**: [Federico Bessi](https://www.linkedin.com/in/federico-bessi)
 
 ---
 
