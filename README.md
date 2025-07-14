@@ -5,9 +5,6 @@
 
 
 ---
-> **👷 Repository Under Construction 🚧**  
-> This repository is a work in progress. I’m continually updating it with new materials, insights, and code. Stay tuned for future commits!
----
 
 ## 1. Introduction
 
